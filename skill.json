@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "maths-in-motion",
+  "title": "Maths in Motion",
+  "status": "in-progress",
+  "group": "Films",
+  "category": "Educational animation",
+  "medium": "Manim animation",
+  "description": "Geometric explanations drawn one step at a time for iBeWonder.",
+  "aspect": [
+    480,
+    480
+  ],
+  "cover": {
+    "example": "honeycomb"
+  },
+  "examples": [
+    {
+      "id": "honeycomb",
+      "note": "Show how regular shapes tile a surface without gaps. An eight second excerpt."
+    }
+  ]
+}

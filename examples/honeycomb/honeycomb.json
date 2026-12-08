@@ -1,0 +1,12 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Why hexagons?",
+  "prompt": {
+    "format": "Manim animation",
+    "scene": "Show how regular shapes tile a surface without gaps.",
+    "drawing": "Use coloured outlines on black and give each construction room to breathe.",
+    "motion": "Draw each side in sequence and repeat the completed shape to build a tiling."
+  }
+}
