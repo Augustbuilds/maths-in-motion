@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Mandelbrot Set",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop: build, hold, fade to black",
+    "subject": "Maths",
+    "scene": "A smooth zoom into the edge of the Mandelbrot set, from the whole shape to a 9,000× close-up of its seahorse valley.",
+    "drawing": "Escape-time colouring in the brand hues (green, cyan, amber, pink) with the set itself pure black; the zoom factor counting up; z → z² + c in LaTeX at the foot.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "Exponential zoom so the speed feels constant; the frame returns to 1× at the end of the loop so it repeats without a jump.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "One tiny rule, z → z² + c, repeated over and over. The points that never escape form the Mandelbrot set, and its edge holds endless detail. You could zoom forever and never reach the bottom.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}

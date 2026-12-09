@@ -2,22 +2,42 @@
   "$schema": "../../schema/skill.schema.json",
   "id": "maths-in-motion",
   "title": "Maths in Motion",
-  "status": "in-progress",
-  "group": "Films",
-  "category": "Educational animation",
-  "medium": "Manim animation",
-  "description": "Geometric explanations drawn one step at a time for iBeWonder.",
+  "status": "published",
+  "group": "Learning",
+  "category": "Explainer loops",
+  "medium": "Python · Manim",
+  "description": "Maths and science explained as seamless 1:1 loops on black: one idea built step by step, six colours, made for iBeWonder.",
   "aspect": [
-    480,
-    480
+    1080,
+    1080
   ],
   "cover": {
-    "example": "honeycomb"
+    "example": "times-tables"
   },
   "examples": [
     {
-      "id": "honeycomb",
-      "note": "Show how regular shapes tile a surface without gaps. An eight second excerpt."
+      "id": "times-tables",
+      "note": "240 dots joined n to n × m: cardioids and nephroids bloom as m slides."
+    },
+    {
+      "id": "fourier-series",
+      "note": "Three spinning circles add up to a square wave."
+    },
+    {
+      "id": "fibonacci-spiral",
+      "note": "Squares of the sequence tile out and one green spiral threads them."
+    },
+    {
+      "id": "chaos-game",
+      "note": "Random halfway jumps draw the Sierpinski triangle."
+    },
+    {
+      "id": "mandelbrot",
+      "note": "A 9,000× zoom into the edge of the set, looping without a jump."
+    },
+    {
+      "id": "double-slit",
+      "note": "Single particles build interference stripes. The newer WonderLoop2 format, with rotating facts."
     }
   ]
 }

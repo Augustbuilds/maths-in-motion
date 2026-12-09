@@ -1,0 +1,6 @@
+.media/
+out/
+music/
+cache/
+assets/fonts/*.ttf
+__pycache__/

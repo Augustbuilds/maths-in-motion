@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Times Tables on a Circle",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop: build, hold, fade to black",
+    "subject": "Maths",
+    "scene": "240 dots on a circle, each joined to the dot at n × m. As m slides from 2 to 6, a cardioid, a nephroid and more cusps bloom.",
+    "drawing": "Hundreds of thin chords coloured round the hue wheel from cyan through amber to pink; the multiplier ×m.mm large in white; the cusp count in green beneath.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "m moves continuously and returns to its start for a seamless loop; the shape names fade in as each whole number is reached.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "Put 240 dots on a circle and join every number n to 2 × n. A heart appears: the cardioid. Change the times table and new shapes grow on their own. Hidden inside plain multiplication.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}

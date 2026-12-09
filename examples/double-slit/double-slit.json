@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Double-Slit Experiment",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop2: build in 14 s, hold, rotate facts",
+    "subject": "Physics",
+    "scene": "Single particles leave an amber source and hit a screen through two slits. A trickle of random dots becomes interference stripes, then the waves behind them are revealed.",
+    "drawing": "Grey barrier with two slits; hits as green dots on the screen with a live histogram beside it; circular wavefronts in faint cyan from each slit; a hit counter in amber.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "A slow trickle of hits, then a flood; captions change at the top as the idea builds, and three facts rotate on the bottom line once the full scene holds.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "Fire single particles of light or electrons at a wall with two slits, one at a time. Each lands as one dot, seemingly at random. But after thousands, the dots form stripes, the pattern of two waves interfering. Each particle somehow went through both slits as a wave, and interfered with itself.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}

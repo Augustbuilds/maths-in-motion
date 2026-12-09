@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Fibonacci Spiral",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop: build, hold, fade to black",
+    "subject": "Maths",
+    "scene": "Squares of 1, 1, 2, 3, 5 and 8 tile outward and a quarter arc in each draws one continuous spiral.",
+    "drawing": "Square outlines with an 8% tint in cycling cyan, pink and amber, their sizes written inside; the spiral in green with a soft wide glow under it; the sequence, F(n) = F(n−1) + F(n−2) and 13/8 ≈ 1.618 = φ in LaTeX below.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "One square and its arc per second; the numbers of the sequence appear as their squares land; the rule and φ arrive last, then hold.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "1, 1, 2, 3, 5, 8, 13: each number is the sum of the two before it. Turn them into squares and a spiral appears, the same one in shells, galaxies and sunflowers.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}

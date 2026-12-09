@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Chaos Game",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop: build, hold, fade to black",
+    "subject": "Maths",
+    "scene": "Pick a random corner, jump halfway there, mark the spot, repeat. After 24,000 jumps the Sierpinski triangle appears.",
+    "drawing": "Three corner dots in cyan, pink and amber with a soft halo; every point takes the colour of the corner it jumped toward; a live point counter top right; the three rules as a numbered list top left; P(n+1) = ½(P(n) + V) in green.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "The first jumps are slow and drawn as dashed moves, then the rate accelerates into thousands per second, rendered as a fast point cloud.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "Pick a random corner. Jump halfway there. Mark the spot. Repeat. Pure randomness, yet after thousands of jumps a perfect fractal appears: the Sierpinski triangle.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}

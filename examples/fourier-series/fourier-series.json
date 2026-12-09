@@ -1,0 +1,22 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Maths in Motion",
+  "title": "Fourier Series",
+  "prompt": {
+    "format": "Seamless 1:1 loop, 1080 × 1080 on true black, Manim (Python), WonderLoop: build, hold, fade to black",
+    "subject": "Maths",
+    "scene": "Three spinning circles stacked tip to tip trace a sine sum that sharpens into a square wave beside them.",
+    "drawing": "Circles in cyan, amber and pink, each radius a dim guide; the summed wave in glowing brand green; the target square wave as a dotted white line; the formula underneath with the terms fading in as their circles join.",
+    "palette": "Black background; brand green #53E225 for the hero line or result; white #F4F4F5 for text and guides; cyan #22D3EE, amber #FFB020 and pink #FF4D8D for the parts. No other colours.",
+    "motion": "Circles appear one by one and spin at 1×, 3× and 5× speed; the green trace scrolls right; the loop length is a whole number of periods so the end meets the start.",
+    "type": "Poppins for words, LaTeX for maths; a quiet header: ibewonder · Subject · Topic",
+    "hook": "Spin a few circles, add them up, and a smooth wave turns into a sharp square. That's a Fourier series, and the same idea is inside every MP3, JPEG and Wi-Fi signal.",
+    "avoid": [
+      "more than six colours",
+      "decoration that isn't part of the idea",
+      "text smaller than 17 px at 1080",
+      "a visible jump where the loop restarts"
+    ]
+  }
+}
