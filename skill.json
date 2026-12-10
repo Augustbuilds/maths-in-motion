@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/skill.schema.json",
+  "$schema": "https://codes.innocrafted.com/schema/skill.schema.json",
   "id": "maths-in-motion",
   "title": "Maths in Motion",
   "status": "published",
@@ -17,27 +17,57 @@
   "examples": [
     {
       "id": "times-tables",
-      "note": "240 dots joined n to n × m: cardioids and nephroids bloom as m slides."
+      "note": "240 dots joined n to n × m: cardioids and nephroids bloom as m slides.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p003_times_tables.py",
+        "output": "out/p003_times_tables.mp4"
+      }
     },
     {
       "id": "fourier-series",
-      "note": "Three spinning circles add up to a square wave."
+      "note": "Three spinning circles add up to a square wave.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p001_fourier_series.py",
+        "output": "out/p001_fourier_series.mp4"
+      }
     },
     {
       "id": "fibonacci-spiral",
-      "note": "Squares of the sequence tile out and one green spiral threads them."
+      "note": "Squares of the sequence tile out and one green spiral threads them.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p021_fibonacci_spiral.py",
+        "output": "out/p021_fibonacci_spiral.mp4"
+      }
     },
     {
       "id": "chaos-game",
-      "note": "Random halfway jumps draw the Sierpinski triangle."
+      "note": "Random halfway jumps draw the Sierpinski triangle.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p026_chaos_game.py",
+        "output": "out/p026_chaos_game.mp4"
+      }
     },
     {
       "id": "mandelbrot",
-      "note": "A 9,000× zoom into the edge of the set, looping without a jump."
+      "note": "A 9,000× zoom into the edge of the set, looping without a jump.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p061_mandelbrot.py",
+        "output": "out/p061_mandelbrot.mp4"
+      }
     },
     {
       "id": "double-slit",
-      "note": "Single particles build interference stripes. The newer WonderLoop2 format, with rotating facts."
+      "note": "Single particles build interference stripes. The newer WonderLoop2 format, with rotating facts.",
+      "render": {
+        "cwd": "source",
+        "run": "python3 make.py posts/p214_double_slit.py",
+        "output": "out/p214_double_slit.mp4"
+      }
     }
   ]
 }
