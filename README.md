@@ -40,7 +40,7 @@ colours. The studio behind it has made more than two hundred posts, from Fourier
 | `--music track.mp3 --music-vol 0.55` | Lay music under the loop |
 | `--repeat 2` | Play the loop twice in one file |
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../maths-in-motion --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../maths-in-motion --list`.
 
 ## Use the skill
 
